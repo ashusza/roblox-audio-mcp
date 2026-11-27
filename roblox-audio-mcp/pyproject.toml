@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roblox-audio-mcp"
+version = "0.1.0"
+description = "An open-source Roblox Studio MCP bridge with evidence-based audio tools"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+authors = [{name = "Aashish Sijapati"}]
+dependencies = []
+
+[project.scripts]
+roblox-audio-mcp = "roblox_audio_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["roblox_audio_mcp*"]
